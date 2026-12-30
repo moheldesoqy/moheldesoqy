@@ -5,7 +5,7 @@
 
 # Mohamed Eldesoky
 
-I'm a backend developer at Alhisba Real Estate Company. I build APIs, databases, integrations and cloud apps, mostly as NestJS microservices in TypeScript.
+I'm a backend developer with 4+ years of experience, now at Alhisba Real Estate Company. I build APIs, databases, integrations and cloud apps, mostly as NestJS microservices in TypeScript.
 
 Based in Kuwait, available anywhere in the world.
 
@@ -15,11 +15,11 @@ Based in Kuwait, available anywhere in the world.
 
 ## Work
 
-- [**Alhisba**](https://mohdev.pages.dev/work/alhisba-sign-in), a real estate platform for valuations, auctions and registered deals. I built its notifications, sign-in and weekly newsletter, and integrated Tap Payments.
-- [**TripDeal**](https://mohdev.pages.dev/work/tripdeal), hotel search and booking in English and Arabic. I integrated six or more hotel providers with different APIs, so the app could compare their offers.
-- [**DealatCity**](https://mohdev.pages.dev/work/dealatcity), daily deals, coupons and an online store. I integrated the MyFatoorah payment gateway and worked on checkout, coupons and search.
+- [**Alhisba**](https://mohdev.pages.dev/work/alhisba-sign-in), a real estate platform for valuations, auctions and registered deals, with 10K+ downloads on Google Play. I built its sign-in, notifications and weekly newsletter, integrated Tap Payments and sped up PostgreSQL queries with indexes.
+- [**TripDeal**](https://mohdev.pages.dev/work/tripdeal), hotel search and booking in English and Arabic, with 5K+ downloads. I integrated six or more hotel providers, each with a different API, called them in parallel and compared their offers to find the best deal.
+- [**DealatCity**](https://mohdev.pages.dev/work/dealatcity), daily deals, coupons and an online store, with 50K+ downloads. I integrated the MyFatoorah payment gateway and worked on checkout, coupons and search.
 
-The code belongs to the companies, so each link explains how my part works.
+The code is private, so each link shows how my part works.
 
 ## Tools
 
@@ -30,6 +30,6 @@ The code belongs to the companies, so each link explains how my part works.
 
 Node.js, NestJS, TypeScript, PostgreSQL, MongoDB, DynamoDB, Redis, OpenSearch, Docker and AWS.
 
-I also use AI coding tools: OpenCode, Claude Code, GitHub Copilot and Antigravity.
+I speed up parts of my workflow with AI tools: OpenCode, Claude Code, GitHub Copilot and Antigravity.
 
 I wrote about [building and deploying with Docker, ECR and EC2](https://medium.com/@moheldesoky/building-deploying-with-docker-utilizing-awss-ecr-ec2-bae72d162ebf).
