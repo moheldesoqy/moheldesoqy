@@ -11,6 +11,8 @@ Based in Kuwait, available anywhere in the world.
 
 [Portfolio](https://mohdev.pages.dev) · [Resume](https://mohdev.pages.dev/resume) · [LinkedIn](https://www.linkedin.com/in/mohamed-eldesoky1) · [Email](mailto:mohammedosama779@gmail.com)
 
+<img src="cs.gif" width="500" alt="Pixel art of a dark room with computers, a TV and two cats at the window">
+
 ## Work
 
 - [**Alhisba**](https://mohdev.pages.dev/work/alhisba-sign-in), a real estate platform for valuations, auctions and registered deals. I built its notifications, sign-in and weekly newsletter, and integrated Tap Payments.
