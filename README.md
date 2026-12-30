@@ -15,11 +15,11 @@ Based in Kuwait, available anywhere in the world.
 
 ## Work
 
-- [**Alhisba**](https://mohdev.pages.dev/work/alhisba-sign-in), a real estate platform for valuations, auctions and registered deals, with 10K+ downloads on Google Play. I built its sign-in, notifications and weekly newsletter, integrated Tap Payments and sped up PostgreSQL queries with indexes.
-- [**TripDeal**](https://mohdev.pages.dev/work/tripdeal), hotel search and booking in English and Arabic, with 5K+ downloads. I integrated six or more hotel providers, each with a different API, called them in parallel and compared their offers to find the best deal.
-- [**DealatCity**](https://mohdev.pages.dev/work/dealatcity), daily deals, coupons and an online store, with 50K+ downloads. I integrated the MyFatoorah payment gateway and worked on checkout, coupons and search.
+- [**Alhisba**](https://mohdev.pages.dev/#alhisba), a real estate platform for valuations, auctions and registered deals, with 10K+ downloads on Google Play.
+- [**TripDeal**](https://mohdev.pages.dev/#pixil), hotel search and booking in English and Arabic, with 5K+ downloads.
+- [**DealatCity**](https://mohdev.pages.dev/#pixil), daily deals, coupons and an online store, with 50K+ downloads.
 
-The code is private, so each link shows how my part works.
+I worked on the backend of all three. The code is private.
 
 ## Tools
 
